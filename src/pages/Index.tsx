@@ -11,8 +11,8 @@ import foto4 from '@/assets/WhatsApp Image 2025-12-13 at 20.21.17 (1).jpeg';
 const Index = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);
   
-  // Data de início do relacionamento - 26 de novembro de 2024
-  const startDate = new Date('2024-11-26');
+  // Data de início do relacionamento - 28 de novembro de 2024
+  const startDate = new Date('2024-11-28');
   
   const carouselImages = [foto1, foto2, foto3, foto4];
 
