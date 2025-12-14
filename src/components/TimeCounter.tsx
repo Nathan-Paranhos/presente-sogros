@@ -5,7 +5,7 @@ interface TimeCounterProps {
 }
 
 const TimeCounter = ({ startDate }: TimeCounterProps) => {
-  const [time, setTime] = useState({ days: 0, hours: 0, minutes: 0 });
+  const [time, setTime] = useState({ days: 0, hours: 0, minutes: 0, seconds: 0 });
 
   useEffect(() => {
     const calculateTime = () => {
@@ -15,12 +15,13 @@ const TimeCounter = ({ startDate }: TimeCounterProps) => {
       const days = Math.floor(diff / (1000 * 60 * 60 * 24));
       const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
       const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((diff % (1000 * 60)) / 1000);
       
-      setTime({ days, hours, minutes });
+      setTime({ days, hours, minutes, seconds });
     };
 
     calculateTime();
-    const interval = setInterval(calculateTime, 60000); // Update every minute
+    const interval = setInterval(calculateTime, 1000); // Update every second
     
     return () => clearInterval(interval);
   }, [startDate]);
@@ -41,6 +42,11 @@ const TimeCounter = ({ startDate }: TimeCounterProps) => {
         <div className="flex flex-col items-center">
           <span className="text-foreground tabular-nums">{String(time.minutes).padStart(2, '0')}</span>
           <span className="text-xs md:text-sm text-muted-foreground uppercase tracking-widest mt-1">minutos</span>
+        </div>
+        <span className="text-primary/60">•</span>
+        <div className="flex flex-col items-center">
+          <span className="text-foreground tabular-nums">{String(time.seconds).padStart(2, '0')}</span>
+          <span className="text-xs md:text-sm text-muted-foreground uppercase tracking-widest mt-1">segundos</span>
         </div>
       </div>
     </div>

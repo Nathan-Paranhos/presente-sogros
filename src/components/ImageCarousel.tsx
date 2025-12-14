@@ -39,7 +39,7 @@ const ImageCarousel = ({ images }: ImageCarouselProps) => {
       onTouchEnd={() => setIsPaused(false)}
     >
       {/* Main Image Container */}
-      <div className="relative aspect-[4/3] overflow-hidden rounded-2xl shadow-elegant">
+      <div className="relative aspect-[3/4] overflow-hidden rounded-2xl shadow-elegant">
         {images.map((image, index) => (
           <div
             key={index}
@@ -52,7 +52,7 @@ const ImageCarousel = ({ images }: ImageCarouselProps) => {
             <img
               src={image}
               alt={`Momento ${index + 1}`}
-              className="w-full h-full object-cover"
+              className="w-full h-full object-cover object-center"
             />
             {/* Subtle gradient overlay */}
             <div className="absolute inset-0 bg-gradient-to-t from-background/40 via-transparent to-transparent" />

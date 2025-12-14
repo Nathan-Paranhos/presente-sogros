@@ -3,18 +3,18 @@ import ImageCarousel from '@/components/ImageCarousel';
 import TimeCounter from '@/components/TimeCounter';
 import SpotifyEmbed from '@/components/SpotifyEmbed';
 import PromiseModal from '@/components/PromiseModal';
-import romantic1 from '@/assets/romantic-1.jpg';
-import romantic2 from '@/assets/romantic-2.jpg';
-import romantic3 from '@/assets/romantic-3.jpg';
-import romantic4 from '@/assets/romantic-4.jpg';
+import foto1 from '@/assets/WhatsApp Image 2025-12-13 at 20.21.16.jpeg';
+import foto2 from '@/assets/WhatsApp Image 2025-12-13 at 20.21.16 (1).jpeg';
+import foto3 from '@/assets/WhatsApp Image 2025-12-13 at 20.21.16 (2).jpeg';
+import foto4 from '@/assets/WhatsApp Image 2025-12-13 at 20.21.17 (1).jpeg';
 
 const Index = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);
   
-  // Data de início do relacionamento - ajuste conforme necessário
-  const startDate = new Date('2024-06-07');
+  // Data de início do relacionamento - 26 de novembro de 2024
+  const startDate = new Date('2024-11-26');
   
-  const carouselImages = [romantic1, romantic2, romantic3, romantic4];
+  const carouselImages = [foto1, foto2, foto3, foto4];
 
   return (
     <div className="min-h-screen bg-background overflow-x-hidden">

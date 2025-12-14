@@ -24,14 +24,18 @@ const PromiseModal = ({ isOpen, onClose }: PromiseModalProps) => {
     <div 
       className="fixed inset-0 z-50 flex items-center justify-center p-4"
       onClick={onClose}
+      role="dialog"
+      aria-modal="true"
+      onKeyDown={(e) => e.key === 'Escape' && onClose()}
     >
       {/* Backdrop with blur */}
       <div className="absolute inset-0 bg-background/80 backdrop-blur-md animate-fade-in-slow" />
       
       {/* Modal Content */}
       <div 
-        className="relative z-10 w-full max-w-lg bg-card/90 backdrop-blur-xl border border-border/30 rounded-2xl p-8 md:p-10 shadow-elegant animate-scale-in"
+        className="relative z-10 w-full max-w-lg max-h-[90vh] overflow-y-auto bg-card/90 backdrop-blur-xl border border-border/30 rounded-2xl p-8 md:p-10 shadow-elegant animate-scale-in"
         onClick={(e) => e.stopPropagation()}
+        role="document"
       >
         {/* Close Button */}
         <button
@@ -49,26 +53,40 @@ const PromiseModal = ({ isOpen, onClose }: PromiseModalProps) => {
 
         {/* Promise Text */}
         <div className="space-y-6 text-center text-foreground/90 leading-relaxed font-light">
-          <p>
-            Eu prometo escolher você,<br />
-            mesmo quando o dia for difícil,<br />
-            mesmo quando o mundo for barulho.
+          <p className="text-primary/90 font-normal">
+            Minha pequena,
           </p>
           
           <p>
-            Prometo cuidar da nossa conexão<br />
-            como quem cuida do que não pode perder.
+            Hoje eu te faço uma promessa.
           </p>
           
           <p>
-            Você não é só parte da minha vida.<br />
-            Você é o ponto onde tudo faz sentido.
+            Prometo estar ao seu lado nos dias em que o mundo parecer leve e também naqueles em que tudo parecer pesado demais. Prometo ser abrigo quando você precisar descansar e força quando você achar que não tem mais nenhuma.
           </p>
           
-          <p className="pt-4 text-primary/90">
-            Hoje, nas nossas Bodas de Conexão,<br />
-            eu reafirmo:<br />
-            <span className="text-lg font-normal">é você. Sempre foi.</span>
+          <p>
+            Prometo te amar de forma constante, não como algo passageiro, mas como uma lei fundamental do universo, daquelas que não mudam, não quebram e não falham. Mesmo que o tempo passe, que tudo ao nosso redor se transforme, o que sinto por você continuará estável, como uma constante absoluta.
+          </p>
+          
+          <p>
+            Se um dia a lógica falhar, eu ainda estarei aqui. Se a razão não souber explicar, eu vou sentir por nós dois. Nem mesmo a ciência, com toda a sua precisão, consegue prever o futuro, mas eu posso prometer que, em qualquer cenário possível, em qualquer linha do tempo, a minha escolha sempre será você.
+          </p>
+          
+          <p>
+            Prometo cuidar do seu coração como quem cuida de algo raro e precioso. Prometo respeitar seus sonhos, caminhar ao seu lado e nunca medir esforços quando se tratar de nós.
+          </p>
+          
+          <p>
+            Porque assim como o amor que sinto por você não pode ser calculado, essa promessa também não tem prazo de validade.
+          </p>
+          
+          <p>
+            Eu prometo te amar hoje, amanhã e em todos os sempre que existirem.
+          </p>
+          
+          <p className="pt-4 text-primary/90 font-normal">
+            Minha pequena, essa é a minha promessa. 💖
           </p>
         </div>
 
