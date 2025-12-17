@@ -29,69 +29,68 @@ const PromiseModal = ({ isOpen, onClose }: PromiseModalProps) => {
       onKeyDown={(e) => e.key === 'Escape' && onClose()}
     >
       {/* Backdrop with blur */}
-      <div className="absolute inset-0 bg-background/80 backdrop-blur-md animate-fade-in-slow" />
+      <div className="absolute inset-0 bg-background/95 backdrop-blur-md" />
       
       {/* Modal Content */}
       <div 
-        className="relative z-10 w-full max-w-lg max-h-[90vh] overflow-y-auto bg-card/90 backdrop-blur-xl border border-border/30 rounded-2xl p-8 md:p-10 shadow-elegant animate-scale-in"
+        className="relative z-10 w-full max-w-lg max-h-[90vh] overflow-y-auto ios-card rounded-3xl p-8 md:p-10"
         onClick={(e) => e.stopPropagation()}
         role="document"
       >
+        {/* Decorative top bar - iOS style */}
+        <div className="absolute top-3 left-1/2 -translate-x-1/2 w-10 h-1 rounded-full bg-foreground/20" />
+        
         {/* Close Button */}
         <button
           onClick={onClose}
-          className="absolute top-4 right-4 p-2 text-muted-foreground hover:text-foreground transition-colors duration-300"
+          className="absolute top-4 right-4 p-2 rounded-full bg-foreground/10 text-muted-foreground hover:text-foreground hover:bg-foreground/20 transition-all duration-300"
           aria-label="Fechar"
         >
-          <X className="w-5 h-5" />
+          <X className="w-4 h-4" />
         </button>
 
         {/* Title */}
-        <h2 className="text-2xl md:text-3xl font-light text-center mb-8 tracking-wide text-glow">
-          Minha Promessa
+        <h2 className="text-3xl md:text-4xl font-display font-semibold text-center mb-10 tracking-tight text-primary pt-4 italic">
+          Para Você, Meu Amor
         </h2>
 
         {/* Promise Text */}
-        <div className="space-y-6 text-center text-foreground/90 leading-relaxed font-light">
-          <p className="text-primary/90 font-normal">
-            Minha pequena,
+        <div className="space-y-6 text-center text-foreground/80 leading-relaxed">
+          <p className="text-secondary font-script text-3xl">
+            Oii meu amor,
           </p>
           
-          <p>
-            Hoje eu te faço uma promessa.
+          <p className="font-light">
+            Passando por aqui, nessa mini surpresinha só para falar que amo muito você, amo ter a nossa vida e passar todo o tempo ao seu lado.
           </p>
           
-          <p>
-            Prometo estar ao seu lado nos dias em que o mundo parecer leve e também naqueles em que tudo parecer pesado demais. Prometo ser abrigo quando você precisar descansar e força quando você achar que não tem mais nenhuma.
+          <p className="bg-primary/10 rounded-2xl p-5 border border-primary/20 font-light">
+            Gosto de criar memórias novas ao seu lado, tenho certeza que vamos ter muitas histórias para contar aos nossos filhos.
           </p>
           
-          <p>
-            Prometo te amar de forma constante, não como algo passageiro, mas como uma lei fundamental do universo, daquelas que não mudam, não quebram e não falham. Mesmo que o tempo passe, que tudo ao nosso redor se transforme, o que sinto por você continuará estável, como uma constante absoluta.
+          <p className="font-light">
+            Estamos juntos a mais de 5 anos já e ainda assim parece tão pouco, a vida fica mais leve com você.
           </p>
           
-          <p>
-            Se um dia a lógica falhar, eu ainda estarei aqui. Se a razão não souber explicar, eu vou sentir por nós dois. Nem mesmo a ciência, com toda a sua precisão, consegue prever o futuro, mas eu posso prometer que, em qualquer cenário possível, em qualquer linha do tempo, a minha escolha sempre será você.
+          <p className="bg-secondary/10 rounded-2xl p-5 border border-secondary/20 font-light">
+            Enfim, você é a <span className="text-primary font-display font-semibold italic">mulher da minha vida</span>, obrigado de coração por tudo, sem você eu não seria nada.
           </p>
           
-          <p>
-            Prometo cuidar do seu coração como quem cuida de algo raro e precioso. Prometo respeitar seus sonhos, caminhar ao seu lado e nunca medir esforços quando se tratar de nós.
-          </p>
-          
-          <p>
-            Porque assim como o amor que sinto por você não pode ser calculado, essa promessa também não tem prazo de validade.
-          </p>
-          
-          <p>
-            Eu prometo te amar hoje, amanhã e em todos os sempre que existirem.
-          </p>
-          
-          <p className="pt-4 text-primary/90 font-normal">
-            Minha pequena, essa é a minha promessa. 💖
-          </p>
+          <div className="pt-8">
+            <div className="h-px w-20 mx-auto mb-6 bg-primary/50 rounded-full" />
+            <p className="text-primary font-script text-3xl">
+              Te amo mil milhões
+            </p>
+          </div>
         </div>
 
-        {/* Decorative line */}
-        <div className="line-divider mt-8" />
+        {/* Decorative bottom */}
+        <div className="mt-10 text-center">
+          <div className="h-px w-16 mx-auto mb-4 bg-secondary/30" />
+          <p className="text-sm text-muted-foreground/60 font-display italic">
+            Com amor, Giovane
+          </p>
+        </div>
       </div>
     </div>
   );
