@@ -50,7 +50,7 @@ const Index = () => {
   // Data de início do namoro - 28 de Novembro de 2025
   const startDate = new Date('2025-11-28');
   
-  const carouselImages = [foto1, foto2, foto3, foto4, foto5, foto6, foto7, foto8, foto9, foto10];
+  const carouselImages = [foto2, foto1, foto3, foto4, foto5, foto6, foto7, foto8, foto9, foto10];
 
   useEffect(() => {
     setShowContent(true);
