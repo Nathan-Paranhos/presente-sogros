@@ -47,8 +47,8 @@ const Index = () => {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [showContent, setShowContent] = useState(false);
   
-  // Data de início do relacionamento - 12 de Junho de 2020
-  const startDate = new Date('2020-06-12');
+  // Data de início do namoro - 28 de Novembro de 2025
+  const startDate = new Date('2025-11-28');
   
   const carouselImages = [foto1, foto2, foto3, foto4, foto5, foto6, foto7, foto8, foto9, foto10];
 
@@ -72,15 +72,15 @@ const Index = () => {
             Uma surpresa especial
           </p>
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-display font-semibold tracking-tight mb-4 text-primary italic">
-            Para Isabelly
+            Para Yasmin
           </h1>
           <p className="text-lg md:text-xl text-foreground/80 font-script tracking-wide mb-2">
-            De Giovane, com amor
+            De Khaua, com amor
           </p>
           <div className="h-px w-24 mx-auto my-8 bg-secondary/50" />
           <p className="text-lg md:text-xl text-foreground/70 font-light tracking-wide max-w-md mx-auto leading-relaxed italic">
-            Mais de 5 anos juntos.<br />
-            <span className="text-secondary font-display font-medium not-italic">E a vida fica mais leve com você.</span>
+            É Cinderela, quem diria...<br />
+            <span className="text-secondary font-display font-medium not-italic">Você foi a melhor coisa que me aconteceu.</span>
           </p>
         </div>
 
@@ -122,7 +122,7 @@ const Index = () => {
         </div>
         <TimeCounter startDate={startDate} />
         <p className="text-center text-lg text-foreground/60 mt-10 font-script text-2xl">
-          E ainda parece tão pouco...
+          E quero passar todos os anos ao seu lado...
         </p>
       </section>
 
@@ -131,11 +131,11 @@ const Index = () => {
         <div className="max-w-3xl mx-auto text-center">
           <div className="h-px w-16 mx-auto mb-10 bg-primary/40" />
           <blockquote className="text-3xl md:text-4xl lg:text-5xl font-display font-medium leading-relaxed text-foreground italic">
-            "Você é a mulher da minha vida."
+            "Você é uma garota Zika!"
           </blockquote>
           <div className="h-px w-16 mx-auto mt-10 bg-secondary/40" />
           <p className="text-xl text-foreground/60 mt-8 font-script tracking-wide">
-            Sempre foi, sempre será
+            Além de te amar, eu te admiro muito
           </p>
         </div>
       </section>
@@ -155,14 +155,14 @@ const Index = () => {
       {/* Footer */}
       <footer className="py-16 px-6 text-center border-t border-border/20 relative z-10">
         <p className="text-lg text-foreground/70 tracking-[0.15em] uppercase font-display font-medium">
-          Mais de 5 anos juntos
+          Namorando
         </p>
         <p className="text-xl text-foreground/50 mt-4 font-script">
-          Te amo mil milhões
+          Te amo coisa linda
         </p>
         <div className="h-px w-12 mx-auto my-6 bg-secondary/40" />
         <p className="text-base text-foreground/40 font-display italic tracking-wide">
-          De Giovane para Isabelly
+          De Khaua para Yasmin
         </p>
       </footer>
 

@@ -3,12 +3,7 @@ import { ChevronLeft, ChevronRight } from 'lucide-react';
 
 const SpotifyEmbed = () => {
   const tracks = [
-    '2NnSYdNhqye00il4nRB4tj', // Nocaute - Jorge & Mateus
-    '44pllb9f5QwcrD2kKc0gS0', // Que Sorte A Nossa - Matheus & Kauan
-    '1de5qtvROLxLtMAQrmZjev', // De Janeiro a Janeiro - Roberta Campos, Nando Reis
-    '5w50Ywn17sXpDFDhe0Sxtw', // A Cera - O Surto
-    '3nI0piSOxAik2RCpHGloB7', // Só Os Loucos Sabem - Charlie Brown Jr.
-    '3KK3nLgrRdycpnYxPDVfMV', // Fica - ANAVITÓRIA, Matheus & Kauan
+    '1L3XZAKODPVuBgeJQpJHLM', // Música principal da Yasmin
   ];
 
   const [currentIndex, setCurrentIndex] = useState(0);
