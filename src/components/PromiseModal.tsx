@@ -51,35 +51,35 @@ const PromiseModal = ({ isOpen, onClose }: PromiseModalProps) => {
 
         {/* Title */}
         <h2 className="text-3xl md:text-4xl font-display font-semibold text-center mb-10 tracking-tight text-primary pt-4 italic">
-          Para Você, Cinderela
+          Para Você, Meu Amor
         </h2>
 
         {/* Promise Text */}
         <div className="space-y-6 text-center text-foreground/80 leading-relaxed">
           <p className="text-secondary font-script text-3xl">
-            É Cinderela,
+            Minha Maria,
           </p>
           
           <p className="font-light">
-            Quem diria que a gente ia chegar nesse ponto em que estamos, namorando...
+            Quem diria que a gente ia chegar nesse ponto em que estamos, juntos e apaixonados...
           </p>
           
           <p className="bg-primary/10 rounded-2xl p-5 border border-primary/20 font-light">
-            Saiba que você foi a melhor coisa que me aconteceu esse ano, espero passar todos os outros anos que virão ao seu lado.
+            Saiba que você é a pessoa mais especial da minha vida, e eu quero passar todos os meus dias ao seu lado.
           </p>
           
           <p className="font-light">
-            Você é uma garota Zika e eu sempre falo isso, além de te amar, eu te admiro muito, a sua personalidade, o seu carisma, a sua beleza e lógico que esses olhos.
+            Você é a mulher mais incrível que eu já conheci, além de te amar, eu te admiro muito pela pessoa que você é.
           </p>
           
           <p className="bg-secondary/10 rounded-2xl p-5 border border-secondary/20 font-light">
-            Quero ver você feliz e te proporcionar os <span className="text-primary font-display font-semibold italic">melhores momentos</span> e as melhores coisas.
+            Quero te fazer feliz e te proporcionar os <span className="text-primary font-display font-semibold italic">melhores momentos</span> da sua vida.
           </p>
           
           <div className="pt-8">
             <div className="h-px w-20 mx-auto mb-6 bg-primary/50 rounded-full" />
             <p className="text-primary font-script text-3xl">
-              Te amo coisa linda
+              Te amo infinitamente
             </p>
           </div>
         </div>
@@ -88,7 +88,7 @@ const PromiseModal = ({ isOpen, onClose }: PromiseModalProps) => {
         <div className="mt-10 text-center">
           <div className="h-px w-16 mx-auto mb-4 bg-secondary/30" />
           <p className="text-sm text-muted-foreground/60 font-display italic">
-            Com amor, Khaua
+            Com amor, Cauan
           </p>
         </div>
       </div>

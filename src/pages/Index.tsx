@@ -1,18 +1,8 @@
 import { useState, useEffect } from 'react';
-import ImageCarousel from '@/components/ImageCarousel';
 import TimeCounter from '@/components/TimeCounter';
 import SpotifyEmbed from '@/components/SpotifyEmbed';
 import PromiseModal from '@/components/PromiseModal';
-import foto1 from '@/assets/foto1.jpeg';
-import foto2 from '@/assets/foto2.jpeg';
-import foto3 from '@/assets/foto3.jpeg';
-import foto4 from '@/assets/foto4.jpeg';
-import foto5 from '@/assets/foto5.jpeg';
-import foto6 from '@/assets/foto6.jpeg';
-import foto7 from '@/assets/foto7.jpeg';
-import foto8 from '@/assets/foto8.jpeg';
-import foto9 from '@/assets/foto9.jpeg';
-import foto10 from '@/assets/foto10.jpeg';
+import fotoNos from '@/assets/ChatGPT Image 23 de dez. de 2025, 13_02_42.png';
 
 // Componente de partículas sutis
 const FloatingParticles = () => {
@@ -49,8 +39,6 @@ const Index = () => {
   
   // Data de início do namoro - 28 de Novembro de 2025
   const startDate = new Date('2025-11-28');
-  
-  const carouselImages = [foto2, foto1, foto3, foto4, foto5, foto6, foto7, foto8, foto9, foto10];
 
   useEffect(() => {
     setShowContent(true);
@@ -72,23 +60,31 @@ const Index = () => {
             Uma surpresa especial
           </p>
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-display font-semibold tracking-tight mb-4 text-primary italic">
-            Para Yasmin
+            Para Maria
           </h1>
           <p className="text-lg md:text-xl text-foreground/80 font-script tracking-wide mb-2">
-            De Khaua, com amor
+            De Cauan, com amor
           </p>
           <div className="h-px w-24 mx-auto my-8 bg-secondary/50" />
           <p className="text-lg md:text-xl text-foreground/70 font-light tracking-wide max-w-md mx-auto leading-relaxed italic">
-            É Cinderela, quem diria...<br />
-            <span className="text-secondary font-display font-medium not-italic">Você foi a melhor coisa que me aconteceu.</span>
+            Minha princesa, quem diria...<br />
+            <span className="text-secondary font-display font-medium not-italic">Você é o amor da minha vida.</span>
           </p>
         </div>
 
-        {/* Carousel */}
+        {/* Nossa Foto */}
         <div className={`w-full mt-20 transition-all duration-1000 delay-300 ${showContent ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
-          <ImageCarousel images={carouselImages} />
+          <div className="max-w-md mx-auto">
+            <div className="ios-card rounded-3xl p-2 overflow-hidden">
+              <img 
+                src={fotoNos} 
+                alt="Cauan e Maria" 
+                className="w-full h-auto rounded-2xl object-cover"
+              />
+            </div>
+          </div>
           <p className="text-center text-lg text-foreground/60 mt-10 tracking-wide font-display italic">
-            Nossas memórias
+            Nós dois
           </p>
         </div>
       </section>
@@ -98,7 +94,7 @@ const Index = () => {
         <div className="max-w-xl mx-auto">
           <div className="text-center mb-10">
             <p className="text-sm uppercase tracking-[0.3em] text-secondary font-medium mb-3">
-              Nossa playlist
+              Nossa música
             </p>
             <p className="text-xl text-foreground font-display font-medium italic">
               A trilha sonora do nosso amor
@@ -131,11 +127,11 @@ const Index = () => {
         <div className="max-w-3xl mx-auto text-center">
           <div className="h-px w-16 mx-auto mb-10 bg-primary/40" />
           <blockquote className="text-3xl md:text-4xl lg:text-5xl font-display font-medium leading-relaxed text-foreground italic">
-            "Você é uma garota Zika!"
+            "Você é a mulher mais incrível que eu já conheci!"
           </blockquote>
           <div className="h-px w-16 mx-auto mt-10 bg-secondary/40" />
           <p className="text-xl text-foreground/60 mt-8 font-script tracking-wide">
-            Além de te amar, eu te admiro muito
+            Além de te amar, eu te admiro demais
           </p>
         </div>
       </section>
@@ -158,11 +154,11 @@ const Index = () => {
           Namorando
         </p>
         <p className="text-xl text-foreground/50 mt-4 font-script">
-          Te amo coisa linda
+          Te amo meu amor
         </p>
         <div className="h-px w-12 mx-auto my-6 bg-secondary/40" />
         <p className="text-base text-foreground/40 font-display italic tracking-wide">
-          De Khaua para Yasmin
+          De Cauan para Maria
         </p>
       </footer>
 
