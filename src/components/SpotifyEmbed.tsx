@@ -1,14 +1,14 @@
 const SpotifyEmbed = () => {
-  // Track ID: 2taTIuvGDakcWjchg6Sqri
-  const trackId = '2taTIuvGDakcWjchg6Sqri';
+  // Artist ID: 7pdbu3eMq8PO9nLDHAVaWy
+  const artistId = '7pdbu3eMq8PO9nLDHAVaWy';
 
   return (
     <div className="w-full max-w-md mx-auto">
-      {/* Spotify Track Embed */}
+      {/* Spotify Artist Embed */}
       <div className="overflow-hidden rounded-xl">
         <iframe
           style={{ borderRadius: '12px' }}
-          src={`https://open.spotify.com/embed/track/${trackId}?utm_source=generator&theme=0`}
+          src={`https://open.spotify.com/embed/artist/${artistId}?utm_source=generator&theme=0`}
           width="100%"
           height="352"
           allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"

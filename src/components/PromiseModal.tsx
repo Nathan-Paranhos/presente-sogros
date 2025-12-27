@@ -51,35 +51,39 @@ const PromiseModal = ({ isOpen, onClose }: PromiseModalProps) => {
 
         {/* Title */}
         <h2 className="text-3xl md:text-4xl font-display font-semibold text-center mb-10 tracking-tight text-primary pt-4 italic">
-          Para Você, Meu Amor
+          Para Vocês, Meus Sogros
         </h2>
 
         {/* Promise Text */}
         <div className="space-y-6 text-center text-foreground/80 leading-relaxed">
           <p className="text-secondary font-script text-3xl">
-            Minha Maria,
+            Olá!
           </p>
           
           <p className="font-light">
-            Quem diria que a gente ia chegar nesse ponto em que estamos, juntos e apaixonados...
+            Eu sei que este presente é simples, mas quero que saibam o quanto sou grato por me acolherem em suas vidas. Graças a vocês, ganhei uma nova família e me sinto verdadeiramente acolhido.
           </p>
           
           <p className="bg-primary/10 rounded-2xl p-5 border border-primary/20 font-light">
-            Saiba que você é a pessoa mais especial da minha vida, e eu quero passar todos os meus dias ao seu lado.
+            Agradeço à Isa e a vocês por me permitirem estar ao lado dela, e sou imensamente grato por tê-la em minha vida. Ela mudou completamente meus objetivos e metas, e ela é muito especial para mim. <span className="text-primary font-display font-semibold italic">Eu a amo profundamente.</span>
           </p>
           
           <p className="font-light">
-            Você é a mulher mais incrível que eu já conheci, além de te amar, eu te admiro muito pela pessoa que você é.
+            Também quero agradecer a vocês por toda a liberdade e confiança que me deram para namorar a Isa. O carinho e o respeito que sempre demonstraram fazem toda a diferença, e eu reconheço cada gesto e cada dedicação.
           </p>
           
           <p className="bg-secondary/10 rounded-2xl p-5 border border-secondary/20 font-light">
-            Quero te fazer feliz e te proporcionar os <span className="text-primary font-display font-semibold italic">melhores momentos</span> da sua vida.
+            Em um futuro próximo, eu e a Isa vamos <span className="text-primary font-display font-semibold italic">retribuir todo esse carinho e apoio.</span>
+          </p>
+          
+          <p className="font-light">
+            Sou muito grato por tudo, e o modo como vocês me receberam desde o início, sempre com paciência e carinho, significa muito para mim.
           </p>
           
           <div className="pt-8">
             <div className="h-px w-20 mx-auto mb-6 bg-primary/50 rounded-full" />
             <p className="text-primary font-script text-3xl">
-              Te amo infinitamente
+              Que Deus continue abençoando a vida de todos nós imensamente. ❤️
             </p>
           </div>
         </div>
@@ -88,7 +92,7 @@ const PromiseModal = ({ isOpen, onClose }: PromiseModalProps) => {
         <div className="mt-10 text-center">
           <div className="h-px w-16 mx-auto mb-4 bg-secondary/30" />
           <p className="text-sm text-muted-foreground/60 font-display italic">
-            Com amor, Cauan
+            Com carinho e gratidão, Nathan
           </p>
         </div>
       </div>
